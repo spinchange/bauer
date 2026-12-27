@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>History of the World reading course</title>
+<meta name="claude:search" content="A 52-week reading course through Susan Wise Bauer's History of the World trilogy: the Ancient, Medieval and Renaissance volumes. It is a syllabus with a week-by-week schedule of chapters and pages, a strip showing the whole year with the current week marked, a guiding question and optional primary-source companions for each unit, and essay prompts for review weeks. Also called a reading plan, syllabus or self-study course in world history.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121318);--ink:light-dark(#17171a,#ecebe6);--mute:light-dark(#5d5d66,#a3a3ad);
+--line:light-dark(#e3e1dc,#2b2c34);--panel:light-dark(#f4f2ee,#1b1c23);
+--anc:light-dark(#b27512,#e0a640);--med:light-dark(#284a9e,#7f9ef0);--ren:light-dark(#ad2430,#ef7078);
+--rev:light-dark(#8c8b93,#6c6c76)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5.2vw,52px);font-weight:700}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:700}
+h3{font-size:22px;font-weight:700}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.mute{color:var(--mute)}
+.small{font-size:14px}
+
+/* hero */
+header .lede{font-size:18px;margin-top:14px;max-width:62ch}
+.facts{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:22px}
+.facts b{display:block;font:700 30px/1 Spectral,Georgia,serif}
+.facts span{font-size:14px;color:var(--mute)}
+.year{margin-top:30px}
+.strip{display:grid;grid-template-columns:repeat(52,minmax(0,1fr));gap:2px;height:clamp(70px,11vw,120px)}
+.strip a{display:block;border-radius:2px;position:relative;text-decoration:none}
+.strip a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.strip .now{outline:3px solid var(--ink);outline-offset:2px;z-index:1}
+.strip .done{opacity:.4}
+.terms{display:grid;grid-template-columns:18fr 1fr 15fr 1fr 16fr 1fr;gap:2px;margin-top:8px;font-size:13px}
+.terms div{border-top:3px solid;padding-top:6px}
+.terms div:nth-child(even){border-color:var(--rev)}
+.months{display:grid;grid-template-columns:repeat(52,minmax(0,1fr));gap:2px;margin-top:4px;font-size:13px;color:var(--mute)}
+.months span{white-space:nowrap;overflow:visible}
+.nowcard{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px;background:var(--panel);border-radius:6px;padding:22px}
+.nowcard .big{font:700 clamp(30px,4vw,44px)/1.05 Spectral,Georgia,serif}
+.nowcard ol{margin:0;padding-left:0;list-style:none}
+.nowcard li{padding:5px 0;border-bottom:1px solid var(--line)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin-top:14px;border-radius:4px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
+.btn:focus-visible{outline:3px solid var(--anc);outline-offset:2px}
+@media(max-width:720px){.nowcard{grid-template-columns:1fr}.months span:not(.q){visibility:hidden}}
+
+nav{border-block:1px solid var(--line);padding:10px max(5vw,16px);display:flex;gap:6px 22px;white-space:nowrap;background:var(--bg)}
+nav a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 0}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:5}}
+
+/* method */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:22px}
+.steps div{border-top:3px solid var(--ink);padding-top:12px}
+.steps b{display:block;font:700 22px/1.1 Spectral,Georgia,serif;margin-bottom:6px}
+@media(max-width:820px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.steps{grid-template-columns:1fr}}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+@media(max-width:820px){.rules{grid-template-columns:1fr}}
+
+/* terms */
+.term{border-top:10px solid var(--c)}
+.term .head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:end}
+@media(max-width:820px){.term .head{grid-template-columns:1fr}}
+.term .kicker{color:var(--c);font-weight:600;margin-bottom:8px}
+.unitbar{display:flex;height:14px;gap:2px;margin-top:10px}
+.unitbar div{background:var(--c);opacity:.85}
+.unitbar div:nth-child(even){opacity:.5}
+.unitlbl{display:flex;gap:2px;font-size:13px;margin-top:4px}
+.unitlbl div{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.unit{margin-top:40px}
+.unit .uhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;padding:18px 0;border-top:2px solid var(--c)}
+@media(max-width:820px){.unit .uhead{grid-template-columns:1fr}}
+.unit .q{font:500 20px/1.35 Spectral,Georgia,serif}
+.unit ul{margin:4px 0 0;padding-left:18px}
+.unit li{margin:3px 0}
+.wk{display:grid;grid-template-columns:150px minmax(0,1fr) 120px;gap:20px;padding:14px 0;border-top:1px solid var(--line)}
+.wk.now{background:var(--panel);box-shadow:-12px 0 0 var(--panel),12px 0 0 var(--panel);border-left:4px solid var(--c);padding-left:10px}
+.wk .when b{display:block;font:700 20px/1.1 Spectral,Georgia,serif}
+.wk .ch div{padding:2px 0}
+.wk .ch i{font-style:normal;color:var(--mute);font-size:14px}
+.wk .ch .n{display:inline-block;width:2.2em;color:var(--c);font-weight:600}
+.wk .pp{text-align:right}
+.wk .pp b{display:block;font:700 22px/1 Spectral,Georgia,serif}
+.load{height:6px;background:var(--line);border-radius:3px;margin-top:8px}
+.load div{height:100%;background:var(--c);border-radius:3px}
+@media(max-width:640px){.wk{grid-template-columns:minmax(0,1fr) auto}.wk .ch{grid-column:1/-1;grid-row:2}}
+.review{background:var(--panel)}
+.review .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px}
+@media(max-width:820px){.review .wrap{grid-template-columns:1fr}}
+.review ol{margin:0;padding-left:20px}
+.review li{margin:6px 0}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 8px;border-radius:3px;background:var(--ink);color:var(--bg);margin-bottom:10px}
+footer{border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap">
+  <h1>A year through Bauer’s History of the World</h1>
+  <p class="lede">Bauer’s Ancient, Medieval and Renaissance volumes, from the first Sumerian kings to the fall of Constantinople in 1453, read in order over 52 weeks: three terms, fifteen units, one review week after each book.</p>
+  <div class="facts">
+   <div><b>14 Dec 2026</b><span>Week 1 begins (Monday)</span></div>
+   <div><b>12 Dec 2027</b><span>Week 52 ends</span></div>
+   <div><b>264 chapters</b><span>2,098 pages of text</span></div>
+   <div><b>~43 pages</b><span>a week, about 2½ hours</span></div>
+  </div>
+  <div class="year">
+   <div class="strip" id="strip" aria-label="The 52 weeks of the course, coloured by book"></div>
+   <div class="months" id="months" aria-hidden="true"></div>
+   <div class="terms">
+    <div style="border-color:var(--anc)"><b>Term I · Ancient</b><br><span class="mute">Earliest accounts – AD 312</span></div>
+    <div title="Review week"></div>
+    <div style="border-color:var(--med)"><b>Term II · Medieval</b><br><span class="mute">AD 312 – 1129</span></div>
+    <div title="Review week"></div>
+    <div style="border-color:var(--ren)"><b>Term III · Renaissance</b><br><span class="mute">1100 – 1453</span></div>
+    <div title="Capstone week"></div>
+   </div>
+  </div>
+  <div class="nowcard" id="nowcard"></div>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+ <a href="#method">How each week works</a>
+ <a href="#ancient">Term I · Ancient</a>
+ <a href="#medieval">Term II · Medieval</a>
+ <a href="#renaissance">Term III · Renaissance</a>
+ <a href="#capstone">Capstone</a>
+</nav>
+
+<section class="band" id="method">
+ <div class="wrap">
+  <h2>Each week runs the same four steps</h2>
+  <p class="mute" style="margin-top:10px">The routine follows Bauer’s own method for reading history in <i>The Well-Educated Mind</i>: first get the story straight, then ask what it means.</p>
+  <div class="steps">
+   <div><b>1 · Read</b>The week’s chapters, about 43 pages. Six or seven pages a day, or three sittings of fifteen. Chapters stay whole: no week stops mid-chapter.</div>
+   <div><b>2 · Note</b>One sentence per chapter: who acted, where, and what changed. Five to seven sentences a week. This is your record of the course.</div>
+   <div><b>3 · Place</b>Find each chapter’s maps before you read it. Put the week’s three or four key dates on one running timeline that lasts all year.</div>
+   <div><b>4 · Think</b>On Sunday, spend 20 minutes answering the unit’s guiding question in one paragraph, using only evidence from this week’s pages.</div>
+  </div>
+  <div class="rules">
+   <div><h3>End of each unit</h3><p style="margin-top:8px">Turn the unit’s weekly paragraphs into a one-page essay on its guiding question. Fifteen essays across the year.</p></div>
+   <div><h3>Review weeks 19, 35, 52</h3><p style="margin-top:8px">No new reading. Catch up, reread your notes and timeline, and write the term essay (about 1,500 words).</p></div>
+   <div><h3>If you fall behind</h3><p style="margin-top:8px">Don’t double up in the middle of a unit. Keep the current week on schedule and make up missed chapters in the next review week; that is what they are for.</p></div>
+  </div>
+  <p class="small mute" style="margin-top:24px">Page numbers are from the W. W. Norton hardcover first editions (2007, 2010, 2013); paperbacks and ebooks may differ, but chapter numbers don’t. Companion readings are optional, and each one is tied to the chapters it goes with.</p>
+ </div>
+</section>
+
+<div id="terms"></div>
+
+<footer class="band small mute">
+ <div class="wrap">Chapter titles and page numbers are from the publisher’s tables of contents. The schedule, guiding questions and companion pairings were drafted with Claude.</div>
+</footer>
+
+<script>
+{
+const W = [{"ch": [1, 6], "pp": [3, 40], "pages": 40, "titles": [[1, "The Origin of Kingship", "Just north of the Persian Gulf, in the very distant past"], [2, "The Earliest Story", "Sumer, slightly later"], [3, "The Rise of Aristocracy", "Sumer, 3600 BC"], [4, "The Creation of Empire", "The Nile river valley, 3200 BC"], [5, "The Age of Iron", "The Indus river valley, 3102 BC"], [6, "The Philosopher King", "The Yellow river valley, 2852–2205 BC"]], "part": "The Edge of History", "kind": "read", "book": "ancient", "n": 1, "start": "2026-12-14", "end": "2026-12-20"}, {"ch": [7, 12], "pp": [43, 94], "pages": 52, "titles": [[7, "The First Written Records", "Sumer and Egypt, 3800–2400 BC"], [8, "The First War Chronicles", "Sumer, 2700 BC"], [9, "The First Civil War", "Egypt, 3100–2686 BC"], [10, "The First Epic Hero", "Sumer, 2600 BC"], [11, "The First Victory over Death", "Egypt, 2686–2566 BC"], [12, "The First Reformer", "Sumer, 2350 BC"]], "part": "Firsts", "kind": "read", "book": "ancient", "n": 2, "start": "2026-12-21", "end": "2026-12-27"}, {"ch": [13, 18], "pp": [95, 144], "pages": 52, "titles": [[13, "The First Military Dictator", "Sumer, 2334–2279 BC"], [14, "The First Planned Cities", "The Indus river valley, 2300 BC"], [15, "The First Collapse of Empire", "Egypt, 2450–2184 BC"], [16, "The First Barbarian Invasions", "Akkadia, Sumer, and Elam, 2278–2154 BC"], [17, "The First Monotheist", "Sumer and the Western Semitic lands, 2166–1991 BC"], [18, "The First Environmental Disaster", "Sumer, 2037–2004 BC"]], "part": "Firsts", "kind": "read", "book": "ancient", "n": 3, "start": "2026-12-28", "end": "2027-01-03"}, {"ch": [19, 23], "pp": [147, 182], "pages": 36, "titles": [[19, "The Battle for Reunification", "Egypt, 2181–1782 BC"], [20, "The Mesopotamian Mixing Bowl", "Mesopotamia, 2004–1750 BC"], [21, "The Overthrow of the Xia", "The Yellow river valley, 1766 BC"], [22, "Hammurabi's Empire", "Babylonia, 1781–1712 BC"], [23, "The Hyksos Seize Egypt", "Egypt, 1782–1630 BC"]], "part": "Struggle", "kind": "read", "book": "ancient", "n": 4, "start": "2027-01-04", "end": "2027-01-10"}, {"ch": [24, 29], "pp": [183, 218], "pages": 36, "titles": [[24, "King Minos of Crete", "Crete, 1720–1628 BC"], [25, "The Harappan Disintegration", "India, 1750–1575 BC"], [26, "The Rise of the Hittites", "Asia Minor and Mesopotamia, 1790–1560 BC"], [27, "Ahmose Expels the Hyksos", "Egypt, 1570–1546 BC"], [28, "Usurpation and Revenge", "Egypt, 1546–1446 BC"], [29, "The Three-Way Contest", "Egypt, Mesopotamia, and Asia Minor, 1525–1400 BC"]], "part": "Struggle", "kind": "read", "book": "ancient", "n": 5, "start": "2027-01-11", "end": "2027-01-17"}, {"ch": [30, 35], "pp": [219, 258], "pages": 40, "titles": [[30, "The Shifting Capitals of the Shang", "China, 1753–1400 BC"], [31, "The Mycenaeans of Greece", "Crete and Greece, 1600–1400 BC"], [32, "Struggle of the Gods", "Egypt, 1386–1340 BC"], [33, "Wars and Marriages", "Egypt, Mesopotamia, and Asia Minor, 1340–1321 BC"], [34, "The Greatest Battle in Very Ancient Times", "Egypt, Asia Minor, and Assyria, 1321–1212 BC"], [35, "The Battle for Troy", "Asia Minor and Greece, 1260–1230 BC"]], "part": "Struggle", "kind": "read", "book": "ancient", "n": 6, "start": "2027-01-18", "end": "2027-01-24"}, {"ch": [36, 42], "pp": [259, 296], "pages": 40, "titles": [[36, "The First Historical King of China", "China, 1200 BC"], [37, "The Rig Veda", "India, 1200 BC"], [38, "The Wheel Turns Again", "Asia Minor, Assyria, Babylonia, and Egypt, 1212–1190 BC"], [39, "The End of the New Kingdom", "Egypt, 1185–1070 BC"], [40, "The Dark Age of Greece", "Greece, 1200–1050 BC"], [41, "The Dark Age of Mesopotamia", "Mesopotamia, 1119–1032 BC"], [42, "The Fall of the Shang", "China, 1073–1040 BC"]], "part": "Struggle", "kind": "read", "book": "ancient", "n": 7, "start": "2027-01-25", "end": "2027-01-31"}, {"ch": [43, 47], "pp": [299, 343], "pages": 45, "titles": [[43, "The Mandate of Heaven", "China, 1040–918 BC"], [44, "The Bharata War", "Northern India, 950 BC"], [45, "The Son of David", "Israel, Arabia, and Egypt, 1050–931 BC"], [46, "From Western to Eastern Zhou", "China, 918–771 BC"], [47, "The Assyrian Renaissance", "Assyria, Israel, Egypt, and Phoenicia, 934–841 BC"]], "part": "Empires", "kind": "read", "book": "ancient", "n": 8, "start": "2027-02-01", "end": "2027-02-07"}, {"ch": [48, 52], "pp": [344, 390], "pages": 47, "titles": [[48, "New Peoples", "Assyria, Babylonia, and Greece, 850–800 BC"], [49, "Trading Posts and Colonies", "Italy and Greece, 800–720 BC"], [50, "Old Enemies", "Assyria, Urartu, Syria, and Babylonia, 783–727 BC"], [51, "Kings of Assyria and Babylon", "Assyria, Israel, and Egypt, 726–705 BC"], [52, "Spectacular Defeat", "Assyria, Babylonia, Judah, and Egypt, 704–681 BC"]], "part": "Empires", "kind": "read", "book": "ancient", "n": 9, "start": "2027-02-08", "end": "2027-02-14"}, {"ch": [53, 57], "pp": [391, 442], "pages": 52, "titles": [[53, "The Decline of the King", "China, 771–628 BC"], [54, "The Assyrians in Egypt", "Assyria, Babylonia, Phrygia, Lydia, and Egypt, 681–653 BC"], [55, "Medes and Persians", "Assyria, Babylonia, Elam, Media, and Persia, 653–625 BC"], [56, "Conquest and Tyranny", "Greece, Asia Minor, and North Africa, 687–622 BC"], [57, "The Beginnings and End of Empire", "Italy, Assyria, Babylonia, Judah, and Egypt, 650–605 BC"]], "part": "Empires", "kind": "read", "book": "ancient", "n": 10, "start": "2027-02-15", "end": "2027-02-21"}, {"ch": [58, 61], "pp": [443, 490], "pages": 48, "titles": [[58, "A Brief Empire", "Babylonia, Egypt, and Media, 605–580 BC"], [59, "Cyrus the Great", "Babylonia, Lydia, Arabia, Judah, Media, and Persia, 580–539 BC"], [60, "The Republic of Rome", "North Africa, Italy, and Asia Minor, 550–501 BC"], [61, "Kingdoms and Reformers", "India, 560–500 BC"]], "part": "Empires", "kind": "read", "book": "ancient", "n": 11, "start": "2027-02-22", "end": "2027-02-28"}, {"ch": [62, 64], "pp": [491, 536], "pages": 48, "titles": [[62, "The Power of Duty and the Art of War", "China, 551–475 BC"], [63, "The Spreading Persian Empire", "Persia, Egypt, and India, 539–514 BC"], [64, "The Persian Wars", "Persia, Egypt, and Greece, 527–479 BC"]], "part": "Empires", "kind": "read", "book": "ancient", "n": 12, "start": "2027-03-01", "end": "2027-03-07"}, {"ch": [65, 68], "pp": [539, 583], "pages": 45, "titles": [[65, "The Peloponnesian Wars", "Persia, Egypt, Greece, and Sicily, 478–404 BC"], [66, "The First Sack of Rome", "Italy, 495–390 BC"], [67, "The Rise of the Ch'in", "China, 403–325 BC"], [68, "The Macedonian Conquerors", "Persia, Egypt, Greece, and Macedonia, 404–336 BC"]], "part": "Identity", "kind": "read", "book": "ancient", "n": 13, "start": "2027-03-08", "end": "2027-03-14"}, {"ch": [69, 72], "pp": [584, 621], "pages": 38, "titles": [[69, "Rome Tightens Its Grasp", "Italy, Sicily, and Carthage, 367–290 BC"], [70, "Alexander and the Wars of the Successors", "The known world, 336–272 BC"], [71, "The Mauryan Epiphany", "India, 297–231 BC"], [72, "First Emperor, Second Dynasty", "China, 286–202 BC"]], "part": "Identity", "kind": "read", "book": "ancient", "n": 14, "start": "2027-03-15", "end": "2027-03-21"}, {"ch": [73, 75], "pp": [622, 658], "pages": 37, "titles": [[73, "The Wars of the Sons", "The known world, 285–202 BC"], [74, "Roman Liberators and Seleucid Conquerors", "Greece, Macedonia, the Seleucid Empire, and India, 200–168 BC"], [75, "Between East and West", "China, Bactria, Parthia, and India, 200–110 BC"]], "part": "Identity", "kind": "read", "book": "ancient", "n": 15, "start": "2027-03-22", "end": "2027-03-28"}, {"ch": [76, 78], "pp": [659, 696], "pages": 38, "titles": [[76, "Breaking the System", "Italy, Sicily, Greece, and North Africa, 157–121 BC"], [77, "The Problems of Prosperity", "Italy, North Africa, and China, 118–73 BC"], [78, "New Men", "Italy, Britain, Gaul, Egypt, and Parthia, 78–44 BC"]], "part": "Identity", "kind": "read", "book": "ancient", "n": 16, "start": "2027-03-29", "end": "2027-04-04"}, {"ch": [79, 81], "pp": [697, 734], "pages": 38, "titles": [[79, "Empire", "The Roman Empire, Parthia, and Egypt, 44 BC–AD 14"], [80, "Eclipse and Restoration", "China, 33 BC–AD 75"], [81, "The Problem of Succession", "The Roman Empire, Parthia, and India, AD 14–69"]], "part": "Identity", "kind": "read", "book": "ancient", "n": 17, "start": "2027-04-05", "end": "2027-04-11"}, {"ch": [82, 85], "pp": [735, 778], "pages": 44, "titles": [[82, "The Edges of the Roman World", "The Roman Empire, Parthia, and Britain, AD 70–132"], [83, "Children on the Throne", "China, AD 88–182"], [84, "The Mistake of Inherited Power", "The Roman Empire, Parthia, and China, AD 138–222"], [85, "Savior of the Empire", "The Roman Empire, Parthia, and the Persian Empire, AD 222–312"]], "part": "Identity", "kind": "read", "book": "ancient", "n": 18, "start": "2027-04-12", "end": "2027-04-18"}, {"kind": "review-ancient", "n": 19, "start": "2027-04-19", "end": "2027-04-25"}, {"ch": [1, 8], "pp": [3, 60], "pages": 60, "titles": [[1, "One Empire, Under God", "The Roman empire, 312–330"], [2, "Seeking the Mandate of Heaven", "China, 313–402"], [3, "An Empire of the Mind", "India, 319–415"], [4, "The Persian Threat", "The Roman empire, the Persian empire, eastern Africa, and Arabia, 325–361"], [5, "The Apostate", "The Roman empire and the Persian empire, 361–364"], [6, "Earthquake and Invasion", "The Roman empire, Britain, and the Germanic territories, 364–376"], [7, "Refounding the Kingdom", "Goguryeo, Baekje, and Silla, 371–412"], [8, "The Catholic Church", "The Roman empire, 378–382"]], "part": "Unity", "kind": "read", "book": "medieval", "n": 20, "start": "2027-04-26", "end": "2027-05-02"}, {"ch": [9, 14], "pp": [63, 99], "pages": 37, "titles": [[9, "Excommunicated", "The Roman empire, Britain, and the Persian empire, 383–392"], [10, "Cracked in Two", "The Roman empire, 392–396"], [11, "The Sack of Rome", "The western and eastern Roman empires, 396–410"], [12, "One Nature versus Two", "The eastern Roman empire and the Persian empire, 408–431"], [13, "Seeking a Homeland", "The western Roman empire and the Germanic territories, 410–418"], [14, "The Gupta Decline", "India, 415–480"]], "part": "Fractures", "kind": "read", "book": "medieval", "n": 21, "start": "2027-05-03", "end": "2027-05-09"}, {"ch": [15, 20], "pp": [100, 140], "pages": 43, "titles": [[15, "Northern Ambitions", "China, 420–464"], [16, "The Huns", "The Roman empires, the Germanic territories, the Huns, Hispania, and North Africa, 423–450"], [17, "Attila", "The Roman empires, the Germanic territories, and the lands of the Huns, 450–455"], [18, "Orthodoxy", "The eastern Roman empire and the Persian empire, 451–454"], [19, "The High Kings", "The islands of Britain, 451–470"], [20, "The End of the Roman Myth", "The western Roman empire and the Germanic territories, 454–476"]], "part": "Fractures", "kind": "read", "book": "medieval", "n": 22, "start": "2027-05-10", "end": "2027-05-16"}, {"ch": [21, 26], "pp": [143, 185], "pages": 43, "titles": [[21, "The Ostrogoths", "The eastern Roman empire and Italy, 457–493"], [22, "Byzantium", "The eastern Roman empire and the Persian empire, 471–518"], [23, "Aspirations", "China and Goguryeo, Baekje, and Silla, 471–527"], [24, "Resentment", "China, 479–534"], [25, "Elected Kings", "Franks, Visigoths, Vandals, Ostrogoths, and British, 481–531"], [26, "Invasion and Eruption", "India, Sumatra, and Java, 497–535"]], "part": "New Powers", "kind": "read", "book": "medieval", "n": 23, "start": "2027-05-17", "end": "2027-05-23"}, {"ch": [27, 31], "pp": [186, 230], "pages": 45, "titles": [[27, "The Americas", "Mesoamerica, c. 500–600"], [28, "Great and Holy Majesty", "Eastern Africa, Arabia, Persia, and Byzantium, 510–529"], [29, "Pestilence", "Persia, Byzantium, North Africa, and Italy, 532–544"], [30, "The Heavenly Sovereign", "Goguryeo, Baekje, Silla, and Yamato Japan, 536–602"], [31, "Reunification", "China and Goguryeo, 546–612"]], "part": "New Powers", "kind": "read", "book": "medieval", "n": 24, "start": "2027-05-24", "end": "2027-05-30"}, {"ch": [32, 36], "pp": [231, 272], "pages": 42, "titles": [[32, "The South Indian Kings", "India, 543–620"], [33, "Two Emperors", "Italy, the Visigoths, the eastern Roman empire, Persia, and Arabia, 551–579"], [34, "The Mayors of the Palaces", "The kingdom of the Franks, 558–656"], [35, "Gregory the Great", "Italy and the islands of Britain, 572–604"], [36, "The Persian Crusade", "Byzantium, Persia, Slavs, Bulgars, Avars, and Khazars, 589–632"]], "part": "New Powers", "kind": "read", "book": "medieval", "n": 25, "start": "2027-05-31", "end": "2027-06-06"}, {"ch": [37, 41], "pp": [273, 316], "pages": 46, "titles": [[37, "The Prophet", "Arabia, 590–622"], [38, "Tang Dominance", "China, Japan, the Turks, Tibet, and Korea, 622–676"], [39, "The Tribe of Faith", "Arabia, 622–642"], [40, "Intersection", "India and Sri Lanka, 640–684"], [41, "The Troubles of Empire", "Arabia, 643–661"]], "part": "New Powers", "kind": "read", "book": "medieval", "n": 26, "start": "2027-06-07", "end": "2027-06-13"}, {"ch": [42, 47], "pp": [319, 362], "pages": 44, "titles": [[42, "Law and Language", "Italy, Byzantium, the First Bulgarian Empire, and the Umayyads, 643–702"], [43, "Creating the Past", "Japan, 661–714"], [44, "The Days of the Empress", "China, Tibet, and the Eastern Turks, 683–712"], [45, "Paths into Europe", "Byzantium, the Umayyads, Khazars, Bulgarians, Visigoths, and Franks, 705–732"], [46, "The Kailasa of the South", "The Umayyad caliphate and India, 712–780"], [47, "Purifications", "The Umayyads, Byzantium, and Italy, 718–741"]], "part": "States and Kingdoms", "kind": "read", "book": "medieval", "n": 27, "start": "2027-06-14", "end": "2027-06-20"}, {"ch": [48, 52], "pp": [363, 404], "pages": 42, "titles": [[48, "The Abbasids", "The Umayyads, the Khazars, and al-Andalus, 724–763"], [49, "Charlemagne", "Italy, the Franks, the Saxons, and al-Andalus, 737–778"], [50, "The An Lushan Rebellion", "China, the nomadic north, Tibet, Nanzhao, Balhae, and Silla, 751–779"], [51, "Imperator et Augustus", "Byzantium, the Abbasids, Bulgaria, Italy, and the Franks, 775–802"], [52, "The New Sennacherib", "Byzantium, the Abbasids, Bulgaria, and the Franks, 786–814"]], "part": "States and Kingdoms", "kind": "read", "book": "medieval", "n": 28, "start": "2027-06-21", "end": "2027-06-27"}, {"ch": [53, 58], "pp": [405, 449], "pages": 45, "titles": [[53, "Castle Lords and Regents", "Silla and Japan, 790–872"], [54, "The Triumph of the Outsiders", "China and Silla, 806–918"], [55, "The Third Dynasty", "The Abbasid empire, 809–833"], [56, "The Vikings", "The Franks, Byzantium, al-Andalus, and the Rus, 813–862"], [57, "Long-Lived Kings", "India, Sumatra, and Java, 814–900"], [58, "Foreign and Domestic Relations", "Byzantium, Louis the German, Moravia, and Bulgaria, 856–886"]], "part": "States and Kingdoms", "kind": "read", "book": "medieval", "n": 29, "start": "2027-06-28", "end": "2027-07-04"}, {"ch": [59, 65], "pp": [450, 497], "pages": 48, "titles": [[59, "The Second Caliphate", "The Abbasid empire and North Africa, 861–909"], [60, "The Great Army of the Vikings", "The islands of Britain, 865–878"], [61, "Struggle for the Iron Crown", "Italy and the kingdoms of the Franks, 875–899"], [62, "Kampaku", "Japan, 884–940"], [63, "Basileus", "The Byzantine and Bulgarian empires, 886–927"], [64, "The Creation of Normandy", "Italy and Western Francia, 902–911"], [65, "The Kingdom of Germany", "Eastern Francia and Bohemia, 907–935"]], "part": "States and Kingdoms", "kind": "read", "book": "medieval", "n": 30, "start": "2027-07-05", "end": "2027-07-11"}, {"ch": [66, 70], "pp": [498, 538], "pages": 43, "titles": [[66, "The Turn of the Wheel", "India and Sri Lanka, 907–997"], [67, "The Capture of Baghdad", "Al-Andalus, the Abbasid and Fatimid caliphates, and the east, 912–945"], [68, "Three Kingdoms", "Goryeo and China, 918–979"], [69, "Kings of England", "Scandinavia and the islands of Britain, 924–1002"], [70, "The Baptism of the Rus", "Byzantium, Bulgaria, and the Rus, 944–988"]], "part": "States and Kingdoms", "kind": "read", "book": "medieval", "n": 31, "start": "2027-07-12", "end": "2027-07-18"}, {"ch": [71, 75], "pp": [541, 583], "pages": 43, "titles": [[71, "The Holy Roman Emperor", "Germany, Italy, and Western Francia, 950–996"], [72, "The Hardship of Sacred War", "India, Sri Lanka, Srivijaya, and the east of Baghdad, 963–1044"], [73, "Basil the Bulgar-Slayer", "Byzantium, the Abbasids and Fatimids, Bulgaria, and the Rus, 976–1025"], [74, "Defending the Mandate", "China, 979–1033"], [75, "The New Found Land", "Greenland and the Americas, 985–1050"]], "part": "Crusades", "kind": "read", "book": "medieval", "n": 32, "start": "2027-07-19", "end": "2027-07-25"}, {"ch": [76, 79], "pp": [584, 624], "pages": 41, "titles": [[76, "Schism", "Germany, Italy, Hungary, and Byzantium, 1002–1059"], [77, "Danish Domination", "England, Scotland, Scandinavia, Hungary, and Normandy, 1014–1042"], [78, "The Norman Conquest", "England, Norway, and Normandy, 1042–1066"], [79, "The Kings of Spain", "Spain and North Africa, 1016–1108"]], "part": "Crusades", "kind": "read", "book": "medieval", "n": 33, "start": "2027-07-26", "end": "2027-08-01"}, {"ch": [80, 85], "pp": [625, 668], "pages": 44, "titles": [[80, "The Arrival of the Turks", "Byzantium and the lands of the Turks, 1025–1071"], [81, "The Loss of the Song", "China, Goryeo, and the peoples to the north and west, 1032–1172"], [82, "Repentance at Canossa", "Germany, Western Francia, and Italy, 1060–1076"], [83, "The Call", "Byzantium, Italy, Germany, and the Turks, 1071–1095"], [84, "Fighting for Jerusalem", "Byzantium and the lands of the Turks, 1095–1099"], [85, "Aftershocks", "Spain and Jerusalem, 1118–1129"]], "part": "Crusades", "kind": "read", "book": "medieval", "n": 34, "start": "2027-08-02", "end": "2027-08-08"}, {"kind": "review-medieval", "n": 35, "start": "2027-08-09", "end": "2027-08-15"}, {"ch": [1, 6], "pp": [3, 48], "pages": 46, "titles": [[1, "Logic and Compromise", "England, Rome, and the Holy Roman Empire, 1100–1122"], [2, "The Crusader Enemy", "Byzantium, Venice, and the Crusader kingdoms, 1100–1138"], [3, "Anarchy", "England, Western Francia, and the Kingdom of Jerusalem, 1120–1139"], [4, "The Lost Homeland", "China, Dai Viet, and Khmer, 1127–1150"], [5, "Crusade Resurrected", "The Turkish and Crusader kingdoms, 1128–1149"], [6, "Reconquista and Rediscovery", "The Spanish peninsula, 1134–1146"]], "part": "Renaissances", "kind": "read", "book": "renaissance", "n": 36, "start": "2027-08-16", "end": "2027-08-22"}, {"ch": [7, 13], "pp": [49, 93], "pages": 45, "titles": [[7, "Questions of Authority", "France and Italy, 1135–1160"], [8, "The New Song", "China, 1141–1165"], [9, "The Heiji Disturbance", "Japan, 1142–1159"], [10, "Death of an Army", "Goryeo, 1146–1197"], [11, "The First Plantagenet", "England and Western Francia, 1147–1154"], [12, "Frederick Barbarossa", "Germany and Italy, 1147–1177"], [13, "The Almohads in Spain", "North Africa and Spain, 1147–1177"]], "part": "Renaissances", "kind": "read", "book": "renaissance", "n": 37, "start": "2027-08-23", "end": "2027-08-29"}, {"ch": [14, 19], "pp": [94, 140], "pages": 47, "titles": [[14, "“Many Nations”", "Africa, sometime in the twelfth century"], [15, "The Last Fatimid Caliph", "The Turkish and Crusader kingdoms, 1149–1171"], [16, "Monks and Brahmans", "South India, 1150–1189"], [17, "Conquest of the Willing", "Northern India, 1150–1202"], [18, "Death of a Priest", "England and France, 1154–1170"], [19, "Foreign Relations", "Byzantium, Hungary, and the Balkans, 1157–1168"]], "part": "Renaissances", "kind": "read", "book": "renaissance", "n": 38, "start": "2027-08-30", "end": "2027-09-05"}, {"ch": [20, 25], "pp": [141, 184], "pages": 46, "titles": [[20, "The Venetian Problem", "Byzantium and Italy, 1171–1185"], [21, "Resentments", "England, Ireland, and France, 1171–1186"], [22, "Saladin", "The Turkish and Crusader kingdoms, 1171–1188"], [23, "The Gempei War", "Japan, 1179–1185"], [24, "Kings' Crusade", "England, France, and the Turkish and Crusader kingdoms, 1188–1199"], [25, "The Sack of Constantinople", "Byzantium and Europe, 1195–1204"]], "part": "Renaissances", "kind": "read", "book": "renaissance", "n": 39, "start": "2027-09-06", "end": "2027-09-12"}, {"ch": [26, 32], "pp": [187, 232], "pages": 46, "titles": [[26, "Westward", "Central and South America, 1200"], [27, "The Mongol School of Warfare", "China, North and Central Asia, 1201–1215"], [28, "John Softsword", "England and France, 1203–1213"], [29, "Sundiata of the Mali", "Africa, 1203–1240"], [30, "The Jokyu War", "Japan, 1203–1242"], [31, "The Unwanted Throne", "The old Byzantine lands, 1204–1225"], [32, "The First Delhi Sultanate", "Northern and central India, 1206–1236"]], "part": "Invasions, Heresies, and Uprisings", "kind": "read", "book": "renaissance", "n": 40, "start": "2027-09-13", "end": "2027-09-19"}, {"ch": [33, 38], "pp": [233, 274], "pages": 42, "titles": [[33, "Heresy", "France, 1209–1210"], [34, "Reconquest and Failure", "France and the Spanish peninsula, 1210–1213"], [35, "From Bouvines to Magna Carta", "France, England, and the Holy Roman Empire, 1213–1217"], [36, "The Birth of the Inquisition", "France, 1215–1229"], [37, "Moving Westward", "China, North and Central Asia, and the Middle East, 1215–1229"], [38, "South of India", "India and Sri Lanka, 1215–1283"]], "part": "Invasions, Heresies, and Uprisings", "kind": "read", "book": "renaissance", "n": 41, "start": "2027-09-20", "end": "2027-09-26"}, {"ch": [39, 45], "pp": [275, 317], "pages": 43, "titles": [[39, "The Fifth Crusade", "Egypt and the Crusader kingdoms, 1217–1221"], [40, "From the Golden Bull to the Baltic Crusade", "Hungary, Poland, and the Lithuanians, 1218–1233"], [41, "Lakeshores, Highlands, and Hilltops", "Africa, 1221–1290"], [42, "The Sixth Crusade", "The Holy Roman Empire, the Crusader kingdoms, and the Ayyubids, 1223–1229"], [43, "The Tran Dynasty", "Southeast Asia, 1224–1257"], [44, "Young Kings", "England, France, and the kingdoms of Spain, 1227–1242"], [45, "The Mongol Horde", "Most of Asia and Europe, 1229–1248"]], "part": "Invasions, Heresies, and Uprisings", "kind": "read", "book": "renaissance", "n": 42, "start": "2027-09-27", "end": "2027-10-03"}, {"ch": [46, 51], "pp": [318, 358], "pages": 41, "titles": [[46, "The Debt of Hatred", "The Holy Roman Empire, 1229–1250"], [47, "The Shadow of God", "India, 1236–1266"], [48, "The Seventh Crusade", "France, Egypt, and Syria, 1244–1250"], [49, "The Splintering Khanate", "The Mongol conquests, 1246–1264"], [50, "The Mamluks of Egypt", "Egypt, Syria, and the Mongol lands, 1250–1268"], [51, "Louis the Saint", "France and the Kingdom of Jerusalem, 1250–1267"]], "part": "Invasions, Heresies, and Uprisings", "kind": "read", "book": "renaissance", "n": 43, "start": "2027-10-04", "end": "2027-10-10"}, {"ch": [52, 57], "pp": [359, 402], "pages": 44, "titles": [[52, "The Lion's Den", "Germany, Italy, Sicily, and England, 1252–1273"], [53, "The Recapture of Constantinople", "The Latin Empire and the empire of Nicaea, 1254–1261"], [54, "The Last Crusades", "North Africa, Egypt, France, Italy, and the Crusader kingdoms, 1270–1291"], [55, "Kublai Khan", "China, Japan, Goryeo, Champa, and the Dai Viet, 1273–1294"], [56, "The Sicilian Vespers", "Germany, Italy, Sicily, Aragon, and France, 1274–1288"], [57, "The Wars of Edward I", "England, Scotland, Wales, and France, 1275–1299"]], "part": "Invasions, Heresies, and Uprisings", "kind": "read", "book": "renaissance", "n": 44, "start": "2027-10-11", "end": "2027-10-17"}, {"ch": [58, 62], "pp": [403, 440], "pages": 40, "titles": [[58, "The Second Sultanate of Delhi", "India, 1287–1300"], [59, "The End of the Papal Monarchy", "France, Germany, and Italy, 1301–1317"], [60, "The Appearance of the Ottomans", "Byzantium and the Turks of the Il-khanate, 1302–1347"], [61, "The Fall of the Khilji", "India, 1303–1320"], [62, "The Triumph of the Bruce", "Scotland, England, and Ireland, 1304–1314"]], "part": "Invasions, Heresies, and Uprisings", "kind": "read", "book": "renaissance", "n": 45, "start": "2027-10-18", "end": "2027-10-24"}, {"ch": [63, 67], "pp": [443, 477], "pages": 35, "titles": [[63, "The Great Famine", "All of Europe, 1310–1321"], [64, "The Sultan and the Khan", "Egypt, the Il-khanate, and the Golden Horde, 1310–1335"], [65, "Mansa Musa of Mali", "West Africa, 1312–1360"], [66, "After the Famine", "France and England, 1318–1330"], [67, "The Southern and Northern Courts", "Japan, 1318–1339"]], "part": "Catastrophes", "kind": "read", "book": "renaissance", "n": 46, "start": "2027-10-25", "end": "2027-10-31"}, {"ch": [68, 72], "pp": [478, 512], "pages": 37, "titles": [[68, "Rebellions", "India, 1320–1351"], [69, "Naming the Renaissance", "Germany, Italy, and France, 1322–1341"], [70, "The Cities in the Lake", "Central America, 1325–1375"], [71, "A Hundred Years of War", "France and England, 1329–1347"], [72, "The End of the World", "Asia, Europe, and India, 1338–1353"]], "part": "Catastrophes", "kind": "read", "book": "renaissance", "n": 47, "start": "2027-11-01", "end": "2027-11-07"}, {"ch": [73, 78], "pp": [515, 556], "pages": 42, "titles": [[73, "The Will to War", "France, England, and the Spanish kingdoms, 1349–1369"], [74, "White Lotus, Red Turban", "China, 1351–1382"], [75, "After the Mongols", "Southeast Asia, 1351–1399"], [76, "The Turks and the Desperate Emperor", "Byzantium and the lands of the Turks, with side journeys to France and Italy"], [77, "The Disintegration of Delhi", "India and Sri Lanka, 1352–1388"], [78, "The Union of Krewo", "Poland, Hungary, and Lithuania, 1364–1399"]], "part": "Regroupings", "kind": "read", "book": "renaissance", "n": 48, "start": "2027-11-08", "end": "2027-11-14"}, {"ch": [79, 84], "pp": [557, 597], "pages": 41, "titles": [[79, "The Rebirth of the Mongol Horde", "Central Asia, the Middle East, India, and the Rus', 1367–1399"], [80, "Compromises and Settlements", "The Korean peninsula and Japan, 1368–1392"], [81, "The House of Visconti and the Papal States", "France and Italy, 1368–1390"], [82, "Bad Beginnings", "France and England, 1369–1381"], [83, "Dislocation", "Africa, 1370–1399"], [84, "Madness and Usurpation", "Castile, Portugal, England, and France, 1383–1401"]], "part": "Regroupings", "kind": "read", "book": "renaissance", "n": 49, "start": "2027-11-15", "end": "2027-11-21"}, {"ch": [85, 89], "pp": [598, 634], "pages": 39, "titles": [[85, "The Battle of Nicopolis", "The Ottoman empire, Constantinople, and eastern Europe, 1385–1396"], [86, "The Union and Disunion of Kalmar", "Scandinavia, 1387–1449"], [87, "The Hussite Uprising", "Germany, Italy, Hungary, and Bohemia, 1388–1419"], [88, "The Taking of France", "France and England, 1401–1420"], [89, "After Timurlane", "North India, Timur's empire, the Ottomans, Egypt, and Byzantium, 1401–1415"]], "part": "Regroupings", "kind": "read", "book": "renaissance", "n": 50, "start": "2027-11-22", "end": "2027-11-28"}, {"ch": [90, 94], "pp": [637, 682], "pages": 46, "titles": [[90, "The Withdrawal of the Ming", "China and the Dai Viet, 1405–1455"], [91, "Failure", "The old Holy Roman Empire and the remnants of Byzantium, 1412–1440"], [92, "Perpetual Slavery", "Portugal, Castile, and Africa, 1415–1455"], [93, "The Loss of France", "France and England, 1422–1453"], [94, "The Fall", "Byzantium, the Ottomans, Hungary, Germany, Wallachia, Bohemia, and Serbia, 1430–1453"]], "part": "Endings", "kind": "read", "book": "renaissance", "n": 51, "start": "2027-11-29", "end": "2027-12-05"}, {"kind": "capstone", "n": 52, "start": "2027-12-06", "end": "2027-12-12"}];
+const BOOKS = {
+ ancient:{c:'var(--anc)',term:'Term I',title:'The History of the Ancient World',sub:'From the Earliest Accounts to the Fall of Rome (2007)',span:'Weeks 1–18 · 14 Dec 2026 – 18 Apr 2027',
+  blurb:'From the first kings of Sumer to Constantine at the Milvian Bridge. Bauer moves between Mesopotamia, Egypt, India, China, Greece and Rome in strict chronological order, so expect to change continent every chapter. Keep the timeline going from the first week: it is what holds the book together.',
+  units:{
+   'The Edge of History':{q:'How do the earliest king lists and flood stories turn myth into a usable past, and why should a historian take them seriously at all?',
+     co:['The Sumerian King List (ch. 1–2)','Genesis 6–9, the flood narrative (ch. 2)'],
+     ed:[['King List reader','kinglist/'],['King List text','kinglist/text/'],['Genesis 6–9','flood/']]},
+   'Firsts':{q:'Bauer calls everything here a “first”. Which pattern repeats most often: writing, war, god-kingship or overreach? What does the first collapse (ch. 15) have in common with the first empire (ch. 13)?',
+     co:['The Epic of Gilgamesh (ch. 10)','Herodotus, Histories Book 2, on the pyramids (ch. 11)']},
+   'Struggle':{q:'From Hammurabi to the fall of the Shang, what most often breaks a Bronze Age kingdom: invasion, succession, climate or overstretch? Make your case from chapters 38–42.',
+     co:['The Code of Hammurabi (ch. 22)','Homer, the Iliad (ch. 35)','Rig Veda, selected hymns (ch. 37)']},
+   'Empires':{q:'Assyria ruled by terror and Persia by toleration. Which was more durable, and what does the Zhou idea of the Mandate of Heaven (ch. 43) add to the comparison?',
+     co:['1 Kings 1–11, Solomon (ch. 45)','Herodotus Book 1 on Cyrus, Books 7–9 on the Persian Wars (ch. 59, 64)','Confucius, Analects; Sun Tzu, The Art of War (ch. 62)']},
+   'Identity':{q:'How do Rome, Han China and Mauryan India each turn conquered peoples into subjects or citizens? By ch. 85, what does it mean to be “Roman”?',
+     co:['Thucydides, Pericles’ funeral oration and the Melian Dialogue (ch. 65)','Polybius, Histories (ch. 73–76)','Plutarch, Lives of the Gracchi and Caesar (ch. 76–78)','Tacitus, Annals Book 1 (ch. 81)']}
+  }},
+ medieval:{c:'var(--med)',term:'Term II',title:'The History of the Medieval World',sub:'From the Conversion of Constantine to the First Crusade (2010)',span:'Weeks 20–34 · 26 Apr – 8 Aug 2027',
+  blurb:'Constantine to the First Crusade, with China, Korea, Japan, India, Arabia, Africa and the Americas given the same weight as Europe. The connecting thread is how rulers use religion to hold power, and how religion uses rulers. Week 20 is heavy (58 pages) because the first unit is short and is better read in one go.',
+  units:{
+   'Unity':{q:'What does an official faith give an empire, and what does it cost? Compare Constantine (ch. 1) with Gupta India (ch. 3) and the Korean kingdoms (ch. 7).',
+     co:['Eusebius, Life of Constantine (ch. 1)','Ammianus Marcellinus on Julian (ch. 5)']},
+   'Fractures':{q:'Was 476 a “fall” at all? Using chapters 9–20, argue whether the western empire collapsed, was taken over, or simply stopped mattering.',
+     co:['Augustine, City of God Book 1 (ch. 11)','Priscus’s account of his embassy to Attila (ch. 17)']},
+   'New Powers':{q:'Why could Islam spread so fast? What had the long Persian–Byzantine war (ch. 36) and the plague (ch. 29) already done to the old powers?',
+     co:['Boethius, The Consolation of Philosophy (ch. 21)','Procopius, The Secret History (ch. 29, 33)','Cassiodorus, Institutions (ch. 33)','Isidore, Etymologies (ch. 34–35)']},
+   'States and Kingdoms':{q:'What separates a state from a war band with a king? Track law codes, written histories, coinage and succession from Tang China to Alfred’s England.',
+     co:['Kojiki (ch. 43)','Einhard, Life of Charlemagne (ch. 49, 51)','Asser, Life of King Alfred; the Anglo-Saxon Chronicle (ch. 60, 69)']},
+   'Crusades':{q:'Set Urban II’s call (ch. 83) beside Constantine’s vision (ch. 1). How has “Christian empire” changed in eight centuries, and who now claims to speak for it?',
+     co:['Gerbert of Aurillac, Letters (ch. 71)','Psellus, Chronographia (ch. 73, 80)','Anna Komnene, The Alexiad (ch. 83–84)','Fulcher of Chartres, History of the Expedition to Jerusalem (ch. 84)']}
+  }},
+ renaissance:{c:'var(--ren)',term:'Term III',title:'The History of the Renaissance World',sub:'From the Rediscovery of Aristotle to the Conquest of Constantinople (2013)',span:'Weeks 36–51 · 16 Aug – 5 Dec 2027',
+  blurb:'From 1100 to 1453. Bauer’s argument is that a renaissance is a deliberate use of the past to justify the present, and she finds them everywhere, not only in Italy. Watch for every time a ruler or scholar reaches back for an older authority.',
+  units:{
+   'Renaissances':{q:'Where in this unit do people use an old authority (Aristotle, Roman law, the Mandate of Heaven, the crusade itself) as a weapon? Who wins by it?',
+     co:['Hugh of St Victor, Didascalicon (ch. 7)','Abelard, The Story of My Misfortunes (ch. 7)','Usama ibn Munqidh, Book of Contemplation (ch. 15, 22)']},
+   'Invasions, Heresies, and Uprisings':{q:'Mongols, heretics and barons are three kinds of outsider. Which of them changed the established powers most, and which changes lasted?',
+     co:['The Secret History of the Mongols (ch. 27)','Magna Carta, 1215 text (ch. 35)','Joinville, Life of Saint Louis (ch. 48, 51)','Marco Polo, Travels (ch. 55)']},
+   'Catastrophes':{q:'Famine, war and plague arrive together. Using chapters 63–72, who gained power from catastrophe and who lost it?',
+     co:['Ibn Battuta on Mali (ch. 65)','Petrarch, Letter to Posterity (ch. 69)','Boccaccio, Decameron, introduction to Day 1 (ch. 72)']},
+   'Regroupings':{q:'The Ming, Joseon, the Ottomans and the Union of Krewo all rebuild after collapse. What do the regroupings that last have in common?',
+     co:['Froissart, Chronicles (ch. 73, 82)','Ibn Khaldun, the Muqaddimah (ch. 89)']},
+   'Endings':{q:'Bauer ends in 1453, not 1492 or 1517. Argue for or against her choice of ending.',
+     co:['Christine de Pizan, The Song of Joan of Arc (ch. 93)','Kritoboulos, History of Mehmed the Conqueror (ch. 94)']}
+  }}
+};
+const REVIEW = {
+ 'review-ancient':{after:'ancient',tag:'Week 19 · Review',h:'Term I essay',
+  p:'No new reading. Make up any missed chapters, then reread your chapter sentences from start to finish with the timeline beside you.',
+  tasks:['Write about 1,500 words: Bauer’s first kings claim descent from heaven; her last chapter ends with Constantine claiming the favour of the Christian God. How did the justification of power change in between? Use one Mesopotamian, one Chinese and one Roman case.','Cut your timeline down to the 25 events you would keep. This becomes the spine of the capstone.']},
+ 'review-medieval':{after:'medieval',tag:'Week 35 · Review',h:'Term II essay',
+  p:'No new reading. Catch up, reread your notes, and extend the master timeline through 1129.',
+  tasks:['Write about 1,500 words: Bauer’s medieval world has no centre. Choose two regions she follows through the whole book (China and Byzantium, say, or India and the Frankish kingdoms) and argue which institution did most to keep each going: church, bureaucracy, army or dynasty.','Add the 15 medieval events you would keep to your 25-event timeline.']},
+ 'capstone':{after:'renaissance',tag:'Week 52 · Capstone',h:'All three books together',
+  p:'The last week of the year. Finish any remaining chapters, then put all three books together.',
+  tasks:['Write about 2,000 words: each volume ends on a decisive event, Constantine’s victory, the First Crusade and the fall of Constantinople. What changed between 312 and 1453, what didn’t, and what was “the Renaissance” in the end?','Make a one-page timeline of the 50 events you’d keep from all three books.','Reread your first week’s notes from December 2026.']}
+};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pd = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); };
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmt = d => d.getDate() + ' ' + MON[d.getMonth()];
+const range = w => { const a = pd(w.start), b = pd(w.end); return a.getMonth() === b.getMonth() ? a.getDate() + '–' + fmt(b) : fmt(a) + ' – ' + fmt(b); };
+const pages = w => w.pp[1] - w.pp[0] + 1;
+const colOf = w => w.kind === 'read' ? BOOKS[w.book].c : 'var(--rev)';
+const t = new Date(); const today = new Date(t.getFullYear(), t.getMonth(), t.getDate());
+const cur = W.find(w => pd(w.start) <= today && today <= pd(w.end));
+const before = today < pd(W[0].start);
+const focus = cur || (before ? W[0] : null);
+
+// strip
+document.getElementById('strip').innerHTML = W.map(w => {
+ const cls = (focus && w.n === focus.n ? 'now' : '') + (pd(w.end) < today ? ' done' : '');
+ const label = w.kind === 'read' ? `Week ${w.n}, ${range(w)}: ${BOOKS[w.book].title.replace('The History of the ','')} chapters ${w.ch[0]}–${w.ch[1]}` : `Week ${w.n}, ${range(w)}: ${REVIEW[w.kind].h}`;
+ const bg = w.kind === 'read' ? colOf(w) : `repeating-linear-gradient(135deg,var(--rev) 0 3px,transparent 3px 6px)`;
+ return `<a href="#w${w.n}" class="${cls}" style="background:${bg}" aria-label="${esc(label)}" title="${esc(label)}"></a>`;
+}).join('');
+let lastM = -1;
+document.getElementById('months').innerHTML = W.map(w => {
+ const m = pd(w.start).getMonth(); const show = m !== lastM; lastM = m;
+ return `<span class="${m % 3 === 0 && show ? 'q' : ''}">${show ? MON[m] : ''}</span>`;
+}).join('');
+
+// this-week card
+const nc = document.getElementById('nowcard');
+const done = !focus;
+if (done) {
+ nc.innerHTML = `<div><div class="mute">Course complete</div><div class="big">All 52 weeks are behind you.</div></div><div><p>Time for the capstone essay, if it isn’t written yet.</p><a class="btn" href="#capstone">Go to the capstone</a></div>`;
+} else if (focus.kind === 'read') {
+ const b = BOOKS[focus.book];
+ nc.style.borderLeft = `6px solid ${b.c}`;
+ nc.innerHTML = `<div><div class="mute">${before ? 'Starts Monday ' + fmt(pd(focus.start)) : 'This week · ' + range(focus)}</div>
+  <div class="big">Week ${focus.n}: ${esc(b.title.replace('The History of the ',''))}, ch. ${focus.ch[0]}–${focus.ch[1]}</div>
+  <p style="margin-top:10px">pp. ${focus.pp[0]}–${focus.pp[1]}, ${pages(focus)} pages · Unit: ${esc(focus.part)}</p>
+  <a class="btn" href="#w${focus.n}">Go to this week</a></div>
+  <ol>${focus.titles.map(c => `<li><b>${c[0]}</b> ${esc(c[1])} <span class="mute small">${esc(c[2])}</span></li>`).join('')}</ol>`;
+} else {
+ const r = REVIEW[focus.kind];
+ nc.innerHTML = `<div><div class="mute">This week · ${range(focus)}</div><div class="big">${esc(r.tag)}: ${esc(r.h)}</div><a class="btn" href="#w${focus.n}">Go to this week</a></div><div><p>${esc(r.p)}</p></div>`;
+}
+
+// terms
+const html = [];
+for (const key of ['ancient','medieval','renaissance']) {
+ const b = BOOKS[key];
+ const wks = W.filter(w => w.book === key);
+ const total = wks.reduce((s, w) => s + pages(w), 0);
+ const max = Math.max(...W.filter(w => w.kind === 'read').map(pages));
+ const units = Object.keys(b.units);
+ const upages = units.map(u => wks.filter(w => w.part === u).reduce((s, w) => s + pages(w), 0));
+ html.push(`<section class="band term" id="${key}" style="--c:${b.c}"><div class="wrap">
+  <div class="head"><div><div class="kicker">${b.term} · ${b.span}</div><h2>${esc(b.title)}</h2><p class="mute" style="margin-top:8px">${esc(b.sub)}</p></div>
+  <div><p>${esc(b.blurb)}</p></div></div>
+  <div class="unitbar">${upages.map(p => `<div style="flex:${p}"></div>`).join('')}</div>
+  <div class="unitlbl">${units.map((u, i) => `<div style="flex:${upages[i]}" title="${esc(u)}">${esc(u)}</div>`).join('')}</div>
+  <p class="small mute" style="margin-top:6px">${units.length} units · ${wks.length} weeks · ${total} pages</p>`);
+ units.forEach((u, i) => {
+  const U = b.units[u]; const uw = wks.filter(w => w.part === u);
+  html.push(`<div class="unit"><div class="uhead"><div><div class="kicker">Unit ${i+1} · weeks ${uw[0].n}–${uw[uw.length-1].n}</div><h3>${esc(u)}</h3><p class="q" style="margin-top:10px">${esc(U.q)}</p></div>
+   <div><b>Optional companions</b><ul>${U.co.map(c => `<li>${esc(c)}</li>`).join('')}</ul>${U.ed ? `<p class="small" style="margin-top:10px">Reading editions: ${U.ed.map(([t, h]) => `<a href="${h}">${esc(t)}</a>`).join(' · ')}</p>` : ''}</div></div>`);
+  for (const w of uw) {
+   const now = focus && w.n === focus.n ? ' now' : '';
+   html.push(`<div class="wk${now}" id="w${w.n}"><div class="when"><b>Week ${w.n}</b><span class="mute">${range(w)}</span></div>
+    <div class="ch">${w.titles.map(c => `<div><span class="n">${c[0]}</span>${esc(c[1])} <i>${esc(c[2])}</i></div>`).join('')}</div>
+    <div class="pp"><b>${pages(w)} pp</b><span class="mute small">pp. ${w.pp[0]}–${w.pp[1]}</span><div class="load"><div style="width:${Math.round(pages(w)/max*100)}%"></div></div></div></div>`);
+  }
+  html.push(`</div>`);
+ });
+ html.push(`</div></section>`);
+ const rk = Object.keys(REVIEW).find(k => REVIEW[k].after === key);
+ const rw = W.find(w => w.kind === rk); const r = REVIEW[rk];
+ html.push(`<section class="band review${focus && rw.n === focus.n ? ' now' : ''}" id="${rk === 'capstone' ? 'capstone' : 'w' + rw.n}"><div class="wrap">
+  <div>${rk === 'capstone' ? `<span id="w${rw.n}"></span>` : ''}<span class="tag">${esc(r.tag)} · ${range(rw)}</span><h2>${esc(r.h)}</h2><p style="margin-top:10px">${esc(r.p)}</p></div>
+  <div><ol>${r.tasks.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div></div></section>`);
+}
+document.getElementById('terms').innerHTML = html.join('');
+}
+</script>
+</body>
+</html>
